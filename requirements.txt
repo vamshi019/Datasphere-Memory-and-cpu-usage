@@ -1,15 +1,5 @@
-import pandas as pd
-from datetime import datetime, date, time, timedelta
-import plotly.express as px
-import plotly.graph_objects as go
-from dataclasses import dataclass
-from datetime import datetime
-from typing import Any, Dict, Tuple, Optional, List
-
-import pandas as pd
-import streamlit as st
-from dotenv import load_dotenv
-from hdbcli import dbapi
-
-import plotly.express as px
-import plotly.graph_objects as go
+streamlit>=1.30
+pandas>=2.0
+numpy>=1.24
+plotly>=5.18
+hdbcli>=2.19
